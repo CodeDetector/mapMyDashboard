@@ -1,0 +1,16 @@
+{
+  "name": "wa-field-tracker-dashboard",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "wa-field-tracker-core": "github:CodeDetector/wa-field-tracker-core",
+    "wa-field-tracker-feeder-email": "github:CodeDetector/mapMyEmail",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "pino": "^10.3.1"
+  }
+}
